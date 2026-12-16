@@ -270,7 +270,11 @@ An AI-powered platform designed to generate website layouts and content from use
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Adil-inamdar-18/Adil-inamdar-18/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Adil-inamdar-18/Adil-inamdar-18/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Adil-inamdar-18/Adil-inamdar-18/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/Adil-inamdar-18/Adil-inamdar-18/output/github-contribution-grid-snake.svg" width="100%" />
+</picture>
 
 </div>
 
